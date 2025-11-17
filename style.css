@@ -1,0 +1,120 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+    margin: 0;
+    padding: 10px;
+    text-align: center;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1,
+h2,
+h3 {
+    margin: 10px 0;
+}
+
+.add-player {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.add-player input {
+    flex: 1 1 120px;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    min-width: 80px;
+}
+
+.add-player button {
+    flex: 1 1 120px;
+    padding: 8px 12px;
+    border-radius: 5px;
+    border: none;
+    background-color: #10cab7;
+    color: white;
+    cursor: pointer;
+    min-width: 80px;
+}
+
+.add-player button:hover {
+    background-color: #0ba69d;
+}
+
+.sort-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.sort-buttons button {
+    flex: 1 1 150px;
+    padding: 8px 12px;
+    border-radius: 5px;
+    border: none;
+    background-color: #10cab7;
+    color: white;
+    cursor: pointer;
+}
+
+.sort-buttons button:hover {
+    background-color: #0ba69d;
+}
+
+.player {
+    border: 1px solid #ccc;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 5px;
+    color: #333;
+    text-align: center;
+}
+
+.player button {
+    margin: 5px 3px;
+    padding: 5px 8px;
+    border-radius: 5px;
+    border: none;
+    background-color: #10cab7;
+    color: white;
+    cursor: pointer;
+}
+
+.player button:hover {
+    background-color: #0ba69d;
+}
+
+/* Media Queries لجعل الصفحة تناسب الشاشات الصغيرة */
+@media (max-width: 480px) {
+
+    .add-player input,
+    .add-player button,
+    .sort-buttons button {
+        flex: 1 1 100%;
+    }
+
+    .player {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    .player button {
+        flex: 1 1 45%;
+        margin: 5px 2px;
+        font-size: 12px;
+        padding: 5px;
+    }
+}

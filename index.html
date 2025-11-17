@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إدارة لاعبي كرة القدم</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>إدارة لاعبي كرة القدم ⚽</h1>
+
+        <!-- إضافة لاعب -->
+        <div class="add-player">
+            <input type="text" id="name" placeholder="اسم اللاعب">
+            <input type="number" id="age" placeholder="العمر">
+            <input type="text" id="position" placeholder="المركز (مهاجم/وسط/دفاع)">
+            <button id="addBtn">أضف لاعب</button>
+        </div>
+
+        <!-- أزرار الفرز -->
+        <div class="sort-buttons">
+            <button id="sortGoalsAssists">فرز حسب الأداء الكلي</button>
+            <button id="sortAge">فرز حسب العمر</button>
+        </div>
+
+        <!-- قائمة اللاعبين -->
+        <h2>قائمة اللاعبين</h2>
+        <div id="playersList"></div>
+
+        <!-- عدد اللاعبين -->
+        <h3 id="totalPlayers">إجمالي اللاعبين: 0</h3>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
